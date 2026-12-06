@@ -1,2 +1,2 @@
-# my-first-cpp-programs
-My beginner C++ programs
+# my-first-programs
+My beginner C and C++ programs
